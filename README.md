@@ -7,7 +7,7 @@ heart disease from 11 clinical features.
 1,190 patient records with 11 features (age, sex, chest pain type,
 resting blood pressure, cholesterol, fasting blood sugar, resting ECG,
 max heart rate, exercise angina, oldpeak, ST slope). Target: 0 = no heart
-disease, 1 = heart disease. Source: [add dataset link].
+disease, 1 = heart disease. Source: [https://www.kaggle.com/].
 After removing 218 duplicates, 972 records remained.
 
 ## Approach
